@@ -585,9 +585,9 @@ Meeting transcripts and e-mails can contain personal or confidential information
 
 ## Author
 
-**E HEMACHANDRAN**
+**Bharath K**
 
-- **Register Number:** 212224230093
+- **Register Number:** 212224230036
 - **Department:** Artificail Intelligence and Data Science
 - **College:** Saveetha Engineering College
 
@@ -609,11 +609,6 @@ Meeting transcripts and e-mails can contain personal or confidential information
 
 ## License
 
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-
-> **Note:** Third-party libraries (React, FastAPI, SQLAlchemy, PyMuPDF, python-docx and others) are subject to their own licenses.
-
----
 
 ## Acknowledgements
 
